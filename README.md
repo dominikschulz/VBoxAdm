@@ -1,5 +1,10 @@
 [![Project Status: Inactive - The project has reached a stable, usable state but is no longer being actively developed; support/maintenance will be provided as time allows.](http://www.repostatus.org/badges/latest/inactive.svg)](http://www.repostatus.org/#inactive)
 
+# DEPRECATED
+
+This repository is **deprecated**. Please migrated to [VBoxAdm-Go](https://github.com/dominikschulz/vboxadm-go) which offers a seamless migration path.
+
+
 This is the README file for VBoxAdm.
 
 ## Description
